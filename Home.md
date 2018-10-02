@@ -13,4 +13,4 @@ LED_LONG_OFF
 
 We also keep track of "which blink" we are doing.
 
-https://glennsalaman.smugmug.com/Other/Coding/n-RdDrs3/i-9kQtbzQ/A![](https://glennsalaman.smugmug.com/Other/Coding/n-RdDrs3/i-9kQtbzQ/A)
+https://glennsalaman.smugmug.com/Other/Coding/n-RdDrs3/i-9kQtbzQ/A
