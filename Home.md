@@ -13,4 +13,4 @@ LED_LONG_OFF
 
 We also keep track of "which blink" we are doing.
 
-https://user-images.githubusercontent.com/43499190/46357760-c4ef3980-c622-11e8-947f-f7b6991b83d0.jpg
+![ver_led_state_machine](https://user-images.githubusercontent.com/43499190/46357760-c4ef3980-c622-11e8-947f-f7b6991b83d0.jpg)
