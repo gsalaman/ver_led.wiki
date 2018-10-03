@@ -24,3 +24,6 @@ We also keep track of "which blink" we are doing.
 ## Timing Diagram Example (version = 3)
 
 ![ver_led_timeline](https://user-images.githubusercontent.com/43499190/46358954-62e40380-c625-11e8-8d40-61b8e86530bc.jpg)
+
+
+![Screenshot](https://drive.google.com/file/d/1qolk3YEcC-HUnZh_H7Wg1X8570UNU5_V/view?usp=sharing)
